@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classeur Excel | Patterson Dentaire Québec</title>
+<link rel="stylesheet" href="style.css">
+<script src="vendor/xlsx.full.min.js" defer></script>
+<script src="excel.js" defer></script>
+<script src="workbook-loader.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="top">Patterson Dentaire Québec · Solutions pour les professionnels dentaires</div>
+<header><div class="nav">
+<a class="brand" href="index.html"><span class="mark">PD</span><span>Patterson Dentaire Québec<small>PRODUITS · ÉQUIPEMENTS · SOLUTIONS</small></span></a>
+<nav aria-label="Navigation principale"><a href="index.html">Accueil</a>
+<a href="promotions.html">Promotions</a>
+<a href="equipements.html">Équipements</a>
+<a href="marchandises.html">Marchandises</a>
+<a href="manuel.html">PDF de test</a>
+<a href="excel.html" class="active" aria-current="page">Classeur Excel</a></nav>
+</div></header>
+<main id="contenu">
+<section class="intro"><div class="wrap"><span class="tag">DOCUMENT EXCEL</span><h1>Consulter le classeur</h1><p>Choisissez une feuille, puis triez ou filtrez ses colonnes.</p></div></section>
+<div class="wrap">
+<div class="pdf-actions"><a class="btn" href="assets/excel.xlsx" download>Télécharger le fichier Excel</a></div>
+<p id="workbook-status" role="status" aria-live="polite">Chargement du classeur…</p>
+<noscript>Activez JavaScript pour consulter les tableaux. Le fichier reste téléchargeable.</noscript>
+<nav id="workbook-tabs" class="sheet-nav" aria-label="Feuilles du classeur"></nav>
+<div id="workbook-panels"></div>
+</div>
+</main>
+<footer><div class="foot"><div><b>Patterson Dentaire Québec</b><p>Des solutions pour accompagner les professionnels dentaires.</p></div><div><a href="index.html">Retour à l’accueil</a></div></div></footer>
+</body>
+</html>
