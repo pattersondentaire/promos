@@ -94,7 +94,8 @@ nav a:hover, nav a.active {
 }
 
 .hero {
-    background: linear-gradient(110deg, rgba(21, 53, 81, .92), rgba(47, 111, 159, .72)), url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=85') center/cover;
+    background: linear-gradient(110deg, rgba(21, 53, 81, .92), rgba(47, 111, 159, .72)), url('assets/img/pattersondentallogo.png') center/cover;
+    background-size: auto, 40% auto;
     color: white
 }
 
@@ -428,7 +429,7 @@ a:focus-visible {
 
 .sheet-scroll {
     overflow: auto;
-    max-height: 70vh;
+    max-height: 40vh;
     border: 1px solid var(--line);
     border-radius: 8px
 }
@@ -540,4 +541,13 @@ th[aria-sort="descending"] .sort-column::after {
 
 .sheet-table tr[hidden] {
     display: none
+}
+
+.brand-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: contain;
+    background-color: white;
+    padding: 5px;
 }
